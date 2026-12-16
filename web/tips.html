@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tips | AI Loan Eligibility Checker</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="layout">
+<nav class="glass"><div class="brand"><i class="fa-solid fa-building-columns"></i> LoanSense AI</div><a href="index.html"><i class="fa-solid fa-house"></i><span>Home</span></a><a href="eligibility.html"><i class="fa-solid fa-circle-check"></i><span>Loan Eligibility</span></a><a href="credit.html"><i class="fa-solid fa-gauge-high"></i><span>Credit Score</span></a><a href="emi.html"><i class="fa-solid fa-calculator"></i><span>EMI Calculator</span></a><a href="tips.html" class=active aria-current=page><i class="fa-solid fa-wand-magic-sparkles"></i><span>AI Tips</span></a></nav>
+<main>
+<h1>AI Financial Tips</h1>
+<form id="tipsForm" class="glass"><label for="question">What would you like advice on?</label><textarea id="question" rows="4" maxlength="500" required placeholder="How can I reduce my EMI burden?"></textarea><button type="submit">Get tips</button></form>
+<section id="result" class="glass result" aria-live="polite" hidden></section>
+<p class="note">Educational project. Results are estimates, not a lender's decision or financial advice.</p>
+</main>
+</div>
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
